@@ -22,11 +22,11 @@ Laboratoire de recherche et d'enseignement — [Institut FEMTO-ST](https://www.f
 | [MP-GBF-Rigol-DG1022Z](https://github.com/fpalmino-lab/MP-GBF-Rigol-DG1022Z) | TP Générateur Basses Fréquences (Rigol DG1022Z) |
 | [MP-Oscilloscope-Rigol-DS1052E](https://github.com/fpalmino-lab/MP-Oscilloscope-Rigol-DS1052E) | TP Oscilloscope (Rigol DS1052E) |
 | [MP-traitement-signal](https://github.com/fpalmino-lab/MP-traitement-signal) | TP Traitement du signal |
-| [MP-Polarisation](https://github.com/fpalmino-lab/MP-Polarisation) | TP Polarisation de la lumière |
-| [MP-Fourier-optique](https://github.com/fpalmino-lab/MP-Fourier-optique) | TP Optique de Fourier |
-| [MP-TP-Laser](https://github.com/fpalmino-lab/MP-TP-Laser) | TP Laser |
-| [MP-TP-Diffraction-Interference](https://github.com/fpalmino-lab/MP-TP-Diffraction-Interference) | TP Diffraction et Interférences |
-| [MP-TP-electronique-AOP](https://github.com/fpalmino-lab/MP-TP-electronique-AOP) | TP Électronique — Amplificateur Opérationnel |
+| [MP-BUT2-Polarisation](https://github.com/fpalmino-lab/MP-BUT2-Polarisation) | TP Polarisation de la lumière |
+| [MP-BUT2-TP-Fourier-optique](https://github.com/fpalmino-lab/MP-BUT2-TP-Fourier-optique) | TP Optique de Fourier |
+| [MP-BUT2-TP-Laser](https://github.com/fpalmino-lab/MP-BUT2-TP-Laser) | TP Laser |
+| [MP-BUT2-TP-Diffraction-Interferences](https://github.com/fpalmino-lab/MP-BUT2-TP-Diffraction-Interferences) | TP Diffraction et Interférences |
+| [MP-BUT1-TP-Electronique-AOP-1](https://github.com/fpalmino-lab/MP-BUT1-TP-Electronique-AOP-1) | TP Électronique — Amplificateur Opérationnel |
 
 ### Journées Portes Ouvertes
 
