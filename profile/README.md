@@ -19,8 +19,8 @@ Laboratoire de recherche et d'enseignement — [Institut FEMTO-ST](https://www.f
 | TP | Description |
 |----|-------------|
 | [MP-Accoustique](https://github.com/fpalmino-lab/MP-Accoustique) | TP Acoustique |
-| [MP-GBF-Rigol-DG1022Z](https://github.com/fpalmino-lab/MP-GBF-Rigol-DG1022Z) | TP Générateur Basses Fréquences (Rigol DG1022Z) |
-| [MP-Oscilloscope-Rigol-DS1052E](https://github.com/fpalmino-lab/MP-Oscilloscope-Rigol-DS1052E) | TP Oscilloscope (Rigol DS1052E) |
+| [MP-BUT1-GBF-Rigol-DG1022Z](https://github.com/fpalmino-lab/MP-BUT1-GBF-Rigol-DG1022Z) | TP Générateur Basses Fréquences (Rigol DG1022Z) |
+| [MP-BUT1-Oscilloscope-Rigol-DS1052E](https://github.com/fpalmino-lab/MP-BUT1-Oscilloscope-Rigol-DS1052E) | TP Oscilloscope (Rigol DS1052E) |
 | [MP-traitement-signal](https://github.com/fpalmino-lab/MP-traitement-signal) | TP Traitement du signal |
 | [MP-BUT2-TP-Polarisation](https://github.com/fpalmino-lab/MP-BUT2-TP-Polarisation) | TP Polarisation de la lumière |
 | [MP-BUT2-TP-Fourier-optique](https://github.com/fpalmino-lab/MP-BUT2-TP-Fourier-optique) | TP Optique de Fourier |
