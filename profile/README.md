@@ -27,6 +27,7 @@ Laboratoire de recherche et d'enseignement — [Institut FEMTO-ST](https://www.f
 | [MP-BUT2-TP-Laser](https://github.com/fpalmino-lab/MP-BUT2-TP-Laser) | TP Laser |
 | [MP-BUT2-TP-Diffraction-Interferences](https://github.com/fpalmino-lab/MP-BUT2-TP-Diffraction-Interferences) | TP Diffraction et Interférences |
 | [MP-BUT1-TP-Electronique-AOP-1](https://github.com/fpalmino-lab/MP-BUT1-TP-Electronique-AOP-1) | TP Électronique — Amplificateur Opérationnel |
+| [MP-BUT1-AOP-Principaux-Montages](https://github.com/fpalmino-lab/MP-BUT1-AOP-Principaux-Montages) | Principaux montages à ampli op |
 
 ### Journées Portes Ouvertes
 
