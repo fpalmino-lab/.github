@@ -14,8 +14,6 @@ Laboratoire de recherche et d'enseignement — [Institut FEMTO-ST](https://www.f
 
 ## 🎓 Enseignement
 
-## Frank
-frank
 
 ### Mesures Physiques — Travaux Pratiques
 
